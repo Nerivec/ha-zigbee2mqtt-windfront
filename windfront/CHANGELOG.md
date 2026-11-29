@@ -1,3 +1,7 @@
+## v2.15.5
+
+- [WindFront release notes](https://github.com/Nerivec/zigbee2mqtt-windfront/releases/tag/v2.15.5)
+
 ## v2.15.4
 
 - [WindFront release notes](https://github.com/Nerivec/zigbee2mqtt-windfront/releases/tag/v2.15.4)
