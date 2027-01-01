@@ -30,7 +30,7 @@ jobs:
 
       - name: Get app information
         id: info
-        uses: home-assistant/actions/helpers/info@9e9565e68f5a70d874202871f4c4064d23814235
+        uses: home-assistant/actions/helpers/info@edeabbe599813c3fe3fedaca2291cb63968e4311
         with:
           path: "./${{ inputs.app }}"
 
